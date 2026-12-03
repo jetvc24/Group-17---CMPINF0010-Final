@@ -16,3 +16,6 @@ Ahmed's transit datasets
 - [Pittsburgh Neighborhoods](https://data.wprdc.org/dataset/neighborhoods2) — city neighborhood boundaries
 
 Jecintha's Greenery Data: https://data.wprdc.org/dataset/operations-green-spaces
+
+
+Our project compares Pittsburgh neighborhoods using green space, public transit, and community facilities, finding that East Liberty had the most recorded green-space acreage among the 15 neighborhoods analyzed.
