@@ -14,4 +14,4 @@ Ahmed's transit datasets
 - [Pittsburgh Regional Transit Stops](https://data.wprdc.org/dataset/prt-of-allegheny-county-transit-stops) — stop locations
 - [Pittsburgh Neighborhoods](https://data.wprdc.org/dataset/neighborhoods2) — city neighborhood boundaries
 
-Jecintha's Greenery Data:
+Jecintha's Greenery Data: https://data.wprdc.org/dataset/operations-green-spaces
