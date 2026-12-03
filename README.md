@@ -19,3 +19,5 @@ Jecintha's Greenery Data: https://data.wprdc.org/dataset/operations-green-spaces
 
 
 Our project compares Pittsburgh neighborhoods using green space, public transit, and community facilities, finding that East Liberty had the most recorded green-space acreage among the 15 neighborhoods analyzed.
+
+We found Squirrel Hill South to be the best neighborhood by comparing the factors in our project: green space, public transit, and community facilities. Taken together, these measures gave us a broader picture of neighborhood amenities and helped us identify Squirrel Hill South as our strongest overall choice. Squirrel Hill South was in the top 10 in each of our metrics, and was first place by a wide margin in the facilities metric.
