@@ -4,7 +4,7 @@
 
 - Jet CaraCappa - JVC53@pitt.edu
 - Muhammad Ahmed - ahm140@pitt.edu
-- Jecintha Perianayagam - 
+- Jecintha Perianayagam - JAE257@pitt.edu
 
 Canvas Group Number 17
 
